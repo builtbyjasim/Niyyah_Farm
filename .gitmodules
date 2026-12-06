@@ -1,0 +1,3 @@
+[submodule "interactive-3d-model"]
+	path = interactive-3d-model
+	url = https://github.com/builtbyjasim/interactive-3d-model.git
